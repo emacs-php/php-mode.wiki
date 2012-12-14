@@ -7,7 +7,7 @@ Welcome to the wiki for php-mode, which adds support for the [PHP programming la
 Important Pages
 ---------------
 
-* [Plans for Version 1.10](https://github.com/ejmr/php-mode/Wiki/v1.10/)
+* [Plans for Version 1.10](https://github.com/ejmr/php-mode/wiki/Plans-for-Version-1.10)
 
 
 
