@@ -3,7 +3,7 @@ Plans for Version 1.10
 
 These are the features and bug-fixes that will be part of version 1.10 of php-mode.
 
-* [Fix bug when indenting code in a closure.](https://github.com/ejmr/php-mode/issues/42)
+* **(Complete)** [Fix bug when indenting code in a closure.](https://github.com/ejmr/php-mode/issues/42)
 * **(Complete)** Make coding style customizable via `M-x customize`.
 * Add heredoc support from [Philippe Ivaldi’s fork](https://github.com/pivaldi/pi-php-mode).
 * Add a mode menu.
