@@ -10,6 +10,17 @@ Important Pages
 * [Plans for Version 1.10](https://github.com/ejmr/php-mode/wiki/Plans-for-Version-1.10)
 
 
+Related Modes
+-------------
+
+Here are Emacs modes that are either alternatives to this fork of php-mode, or which compliment php-mode.
+
+* [web-mode.el](http://web-mode.org/)
+* [Mewde php-mode](http://mewde.blogspot.com/2008/10/new-update-for-emacs-php-mode.html)
+* [php-mode for XEmacs](http://deboutv.free.fr/lisp/php/index.php)
+* [php-mode by Fred Yankowski](http://www.ontosys.com/src/php-mode.el)
+
+
 
 [php]: http://php.net/
 [emacs]: http://www.gnu.org/software/emacs/
