@@ -16,6 +16,7 @@ Related Modes
 Here are Emacs modes that are either alternatives to this fork of php-mode, or which compliment php-mode.
 
 * [web-mode.el](http://web-mode.org/)
+* [php-mode at Sourceforge](http://php-mode.sourceforge.net/)
 * [Mewde php-mode](http://mewde.blogspot.com/2008/10/new-update-for-emacs-php-mode.html)
 * [php-mode for XEmacs](http://deboutv.free.fr/lisp/php/index.php)
 * [php-mode by Fred Yankowski](http://www.ontosys.com/src/php-mode.el)
