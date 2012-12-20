@@ -10,5 +10,5 @@ These are the features and bug-fixes that will be part of version 1.10 of php-mo
 * Add syntax highlighting for `declare()` syntax like `ticks` and `encoding`.
 * **(Delayed---Cannot Reproduce)** [Properly indent breaks for files starting with a shebang.](https://github.com/ejmr/php-mode/issues/27)
 * Show global variables on Imenu.
-* Address compiler warnings over the use of `flet` in the code.
+* **(Completed)** Address compiler warnings over the use of `flet` in the code.
 * Add the mode to [the Marmalade repo](http://marmalade-repo.org/).
