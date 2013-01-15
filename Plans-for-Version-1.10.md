@@ -11,5 +11,5 @@ These are the features and bug-fixes that will be part of version 1.10 of php-mo
 * Show global variables on Imenu.
 * **(Completed)** Address compiler warnings over the use of `flet` in the code.
 * Add the mode to [the Marmalade repo](http://marmalade-repo.org/).
-* [Fix bug for aligning method calls.](https://github.com/ejmr/php-mode/issues/43)
+* **(Completed)** [Fix bug for aligning method calls.](https://github.com/ejmr/php-mode/issues/43)
 * **(Completed)** Add missing constants acceptable to `htmlspecialchars()` to the list of core constants to highlight.
