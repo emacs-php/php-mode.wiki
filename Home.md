@@ -20,7 +20,7 @@ Here are Emacs modes that are either alternatives to this fork of php-mode, or w
 * [Mewde php-mode](http://mewde.blogspot.com/2008/10/new-update-for-emacs-php-mode.html)
 * [php-mode for XEmacs](http://deboutv.free.fr/lisp/php/index.php)
 * [php-mode by Fred Yankowski](http://www.ontosys.com/src/php-mode.el)
-
+* [pi-php-mode by Philippe Ivaldi](https://github.com/pivaldi/pi-php-mode)
 
 
 [php]: http://php.net/
