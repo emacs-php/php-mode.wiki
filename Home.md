@@ -7,6 +7,7 @@ Welcome to the wiki for php-mode, which adds support for the [PHP programming la
 Important Pages
 ---------------
 
+* [Will GNU Emacs Ever Include php-mode?](https://github.com/ejmr/php-mode/wiki/php-mode-in-GNU-Emacs)
 * [Plans for Version 1.10](https://github.com/ejmr/php-mode/wiki/Plans-for-Version-1.10)
 
 
