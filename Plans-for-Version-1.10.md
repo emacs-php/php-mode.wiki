@@ -7,7 +7,6 @@ These are the features and bug-fixes that will be part of version 1.10 of php-mo
 * **(Completed)** Make coding style customizable via `M-x customize`.
 * **(Completed)** Add a mode menu.
 * **(Complete)** Add syntax highlighting for `declare()` syntax like `ticks` and `encoding`.
-* Show global variables on Imenu.
 * **(Completed)** Address compiler warnings over the use of `flet` in the code.
 * **(Completed)** [Fix bug for aligning method calls.](https://github.com/ejmr/php-mode/issues/43)
 * **(Completed)** Add missing constants acceptable to `htmlspecialchars()` to the list of core constants to highlight.
