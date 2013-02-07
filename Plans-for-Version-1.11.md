@@ -3,3 +3,4 @@
 * Fix marching indentation for multiple catch statements.
 * Show constants on Imenu, both `define()` and `const` constants.
 * Add ERT test cases for all open Github issues.
+* Integration with Eldoc Mode.
