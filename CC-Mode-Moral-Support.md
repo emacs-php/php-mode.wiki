@@ -1,4 +1,4 @@
-CC-mode is a complex beast. Here are some lessons from those who came before.
+CC Mode is a complex beast.  Developers should keep [the official manual](https://www.gnu.org/software/emacs/manual/html_mono/ccmode.html) close at hand.  And here are some lessons from those who came before.
 
 * [`yang-mode`](http://www.emacswiki.org/emacs/yang-mode.el)
 * [`protobuf-mode`](http://code.google.com/p/protobuf/source/browse/trunk/editors/protobuf-mode.el)
