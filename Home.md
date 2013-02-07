@@ -12,6 +12,12 @@ Important Pages
 * **(Released)** [Plans for Version 1.10](https://github.com/ejmr/php-mode/wiki/Plans-for-Version-1.10)
 
 
+For Developers Working on PHP Mode
+----------------------------------
+
+* [CC Mode Moral Support](https://github.com/ejmr/php-mode/wiki/CC-Mode-Moral-Support)
+
+
 Related Modes
 -------------
 
