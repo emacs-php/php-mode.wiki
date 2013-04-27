@@ -7,4 +7,4 @@
 * Integration with Eldoc Mode.
 * [Fix `M-q` with comments beginning with the pound character.](https://github.com/ejmr/php-mode/issues/76)
 * [Fix the highlighting of magic constants.](https://github.com/ejmr/php-mode/issues/75)
-* [Improve `delete-indentation`.](https://github.com/ejmr/php-mode/issues/73)
+* **(Complete)** [Improve `delete-indentation`.](https://github.com/ejmr/php-mode/issues/73)
