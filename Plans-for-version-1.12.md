@@ -1,6 +1,6 @@
-**Projected Release Date:** 1st of September 2013
+**Release Date:** 1st of September 2013
 
-**Note:** This list is subject to change, so not everything listed is guaranteed to be part of the next version.
+**Note:** This list represents what we *will try our best* to complete before the date above, so not everything listed is guaranteed to be part of the next version.
 
 * Treat `unset()` as a language built-in.
 * Show constants via Imenu, including both those using `const` and `define()`.
@@ -15,4 +15,3 @@
 * Thoroughly search for any conflicts between PHP Mode and [Web Mode](http://web-mode.org).
 * If Web Mode is available and `web-mode-extra-php-constants` exists then include those values in `php-constants`.
 * [Fix <code>M-q</code> on comments beginning with the pound sign.](https://github.com/ejmr/php-mode/issues/76)
-* 
