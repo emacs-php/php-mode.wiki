@@ -3,8 +3,16 @@
 **Note:** This list is subject to change, so not everything listed is guaranteed to be part of the next version.
 
 * Treat `unset()` as a language built-in.
-* Automatically enable PHP Mode for Amaka scripts.
-* [Fix indentation with magic constants.](https://github.com/ejmr/php-mode/issues/102)
+* Show constants via Imenu, including both those using `const` and `define()`.
+* **(Complete)** Automatically enable PHP Mode for Amaka scripts.
+* [Fix indentation with magic constants.](https://github.com/ejmr/php-mode/issues/102)  There is [a related issue](https://github.com/ejmr/php-mode/issues/75) and [a relevant mailing list post](http://article.gmane.org/gmane.emacs.help/89444).
 * [Fix marching indentation with multiple catch blocks.](https://github.com/ejmr/php-mode/issues/68)
 * [Fix multi-line use statements.](https://github.com/ejmr/php-mode/issues/100)
 * [Fix indentation for heredocs and nowdocs.](https://github.com/ejmr/php-mode/issues/113)
+* Fix Imenu not recognizing static methods.
+* Mention in the README that the Marmalade repository has an out-dated version of PHP Mode.
+* Add installation instructions to the README.  (Wow we've never actually done this...  Big oversight on my part---ejmr)
+* Thoroughly search for any conflicts between PHP Mode and [Web Mode](http://web-mode.org).
+* If Web Mode is available and `web-mode-extra-php-constants` exists then include those values in `php-constants`.
+* [Fix <code>M-q</code> on comments beginning with the pound sign.](https://github.com/ejmr/php-mode/issues/76)
+* 
