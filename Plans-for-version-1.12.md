@@ -18,3 +18,4 @@
 * Thoroughly search for any conflicts between PHP Mode and [Web Mode](http://web-mode.org).
 * If Web Mode is available and `web-mode-extra-php-constants` exists then include those values in `php-constants`.
 * [Fix <code>M-q</code> on comments beginning with the pound sign.](https://github.com/ejmr/php-mode/issues/76)
+* **(Complete)** Fix PHP Mode not applying the correct syntax highlighting to function calls using sub-namespaces.
