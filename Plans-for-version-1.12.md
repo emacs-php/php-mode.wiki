@@ -2,6 +2,7 @@
 
 **Note:** This list represents what we *will try our best* to complete before the date above, so not everything listed is guaranteed to be part of the next version.
 
+* **(Complete)** Show links to the project site and wiki when using `M-x customize-group`.
 * **(Complete)** Treat `unset()` as a language built-in.
 * **(Complete)** Correctly highlight `enddeclare`.
 * **(Complete)** Do not treat `const` as a type-hint.
