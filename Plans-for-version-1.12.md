@@ -2,7 +2,9 @@
 
 **Note:** This list represents what we *will try our best* to complete before the date above, so not everything listed is guaranteed to be part of the next version.
 
-* Treat `unset()` as a language built-in.
+* **(Complete)** Treat `unset()` as a language built-in.
+* **(Complete)** Correctly highlight `enddeclare`.
+* **(Complete)** Do not treat `const` as a type-hint.
 * Show constants via Imenu, including both those using `const` and `define()`.
 * **(Complete)** Automatically enable PHP Mode for Amaka scripts.
 * [Fix indentation with magic constants.](https://github.com/ejmr/php-mode/issues/102)  There is [a related issue](https://github.com/ejmr/php-mode/issues/75) and [a relevant mailing list post](http://article.gmane.org/gmane.emacs.help/89444).
