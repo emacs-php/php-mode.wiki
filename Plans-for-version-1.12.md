@@ -9,7 +9,7 @@
 * Show constants via Imenu, including both those using `const` and `define()`.
 * **(Complete)** Automatically enable PHP Mode for Amaka scripts.
 * **(Complete)** [Fix indentation with magic constants.](https://github.com/ejmr/php-mode/issues/102)  There is [a related issue](https://github.com/ejmr/php-mode/issues/75) and [a relevant mailing list post](http://article.gmane.org/gmane.emacs.help/89444).
-* [Fix marching indentation with multiple catch blocks.](https://github.com/ejmr/php-mode/issues/68)
+* **(Complete)** [Fix marching indentation with multiple catch blocks.](https://github.com/ejmr/php-mode/issues/68)
 * [Fix multi-line use statements.](https://github.com/ejmr/php-mode/issues/100)
 * [Fix indentation for heredocs and nowdocs.](https://github.com/ejmr/php-mode/issues/113)
 * Fix Imenu not recognizing static methods.
