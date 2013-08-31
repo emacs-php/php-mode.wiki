@@ -16,7 +16,7 @@
 * **(Complete)** Mention in the README that the Marmalade repository has an out-dated version of PHP Mode.
 * **(Complete)** Add installation instructions to the README.  (Wow we've never actually done this...  Big oversight on my part---ejmr)
 * Thoroughly search for any conflicts between PHP Mode and [Web Mode](http://web-mode.org).
-* If Web Mode is available and `web-mode-extra-php-constants` exists then include those values in `php-constants`.
+* **(Complete)** If Web Mode is available and `web-mode-extra-php-constants` exists then include those values in `php-constants`.
 * [Fix <code>M-q</code> on comments beginning with the pound sign.](https://github.com/ejmr/php-mode/issues/76)
 * **(Complete)** Fix PHP Mode not applying the correct syntax highlighting to function calls using sub-namespaces.
 * **(Complete)** [Fix aligning chained method calls inside of arrays.](https://github.com/ejmr/php-mode/issues/115)
