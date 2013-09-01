@@ -1,6 +1,6 @@
 **Release Date:** 1st of September 2013
 
-**Note:** This list represents what we *will try our best* to complete before the date above, so not everything listed is guaranteed to be part of the next version.
+**Note:** I was not able to address everything below for this release.  But I will be carrying over the incomplete issues for the next version.
 
 * **(Complete)** Show links to the project site and wiki when using `M-x customize-group`.
 * **(Complete)** Treat `unset()` as a language built-in.
