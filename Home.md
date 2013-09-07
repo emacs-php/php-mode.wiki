@@ -8,6 +8,7 @@ Important Pages
 ---------------
 
 * [Will GNU Emacs Ever Include php-mode?](https://github.com/ejmr/php-mode/wiki/Will-GNU-Emacs-Ever-Include-php-mode%3F)
+* [Plans for Version 1.13](https://github.com/ejmr/php-mode/wiki/Plans-for-Version-1.13)
 * **(Released)** [Plans for Version 1.12](https://github.com/ejmr/php-mode/wiki/Plans-for-Version-1.12)
 * **(Released)** [Plans for Version 1.11](https://github.com/ejmr/php-mode/wiki/Plans-for-Version-1.11)
 * **(Released)** [Plans for Version 1.10](https://github.com/ejmr/php-mode/wiki/Plans-for-Version-1.10)
