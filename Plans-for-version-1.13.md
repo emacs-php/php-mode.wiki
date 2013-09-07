@@ -6,4 +6,4 @@ Version 1.13 will try to address the issues which we did not complete prior to r
 * [Fix argument line-up indentation.](https://github.com/ejmr/php-mode/issues/128)
 * **(Partially Fixed)** [Finish fixing multiline `use` statements.](https://github.com/ejmr/php-mode/issues/100)
 * [Improve the way we modify `auto-mode-alist`.](https://github.com/ejmr/php-mode/issues/105)
-* [Incorporate `inf-php` with the author's permission.](https://github.com/ejmr/php-mode/issues/103)
+* Allow users to customize a REPL to use like [<code>inf-php</code>](https://github.com/taksatou/inf-php) or [Boris](https://github.com/d11wtq/boris).
