@@ -32,7 +32,7 @@ Here are Emacs modes that are either alternatives to this fork of php-mode, or w
 * [php-mode by Fred Yankowski](http://www.ontosys.com/src/php-mode.el)
 * [pi-php-mode by Philippe Ivaldi](https://github.com/pivaldi/pi-php-mode)
 * [phpplus-mode by Brian Zwahr](https://github.com/echosa/phpplus-mode)
-
+* [Extensions to php mode by David Arroyo](https://savannah.nongnu.org/projects/php-ext-el/)
 
 [php]: http://php.net/
 [emacs]: http://www.gnu.org/software/emacs/
