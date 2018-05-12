@@ -31,7 +31,7 @@ We are planning a matrix of test versions and support periods based on [Debian's
 
 ## for macOS users
 
-Install Emacs from [Homebrew](https://brew.sh/) or compile from source code.  Alternatively you can download the installer from [GNU Emacs For Mac OS X] (https://emacsformacosx.com/).
+Install Emacs from [Homebrew](https://brew.sh/) or compile from source code.  Alternatively you can download the installer from [GNU Emacs For Mac OS X](https://emacsformacosx.com/).
 
 Do not use Emacs bundled with macOS.  Do not try to use `/usr/bin/emacs` (Emacs 22) because it has security problems as well as being too old.
 
