@@ -17,9 +17,9 @@ We recommend using the latest stable version of [GNU Emacs](https://www.gnu.org/
 |    25.2 | **Supported**                         |
 |    25.1 | *Compatible*, but it is not tested.   |
 |    24.5 | Supported, *until 2020*.              |
-|    24.4 | Supported, *until 2020*.              |
-|    24.3 | *Compatible*, but it is not tested.   |
-|  ≦ 24.2 | **No longer supported**               |
+|    24.4 | *Compatible*, but it is not tested.   |
+|    24.3 | Supported, *until 2020*.              |
+|  < 24.2 | **No longer supported**               |
 
 ## for UNIX/Linux users
 
