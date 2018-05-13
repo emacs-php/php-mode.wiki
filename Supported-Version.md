@@ -19,7 +19,9 @@ We recommend using the latest stable version of [GNU Emacs](https://www.gnu.org/
 |    24.5 | Supported, *until 2020*.              |
 |    24.4 | *Compatible*, but it is not tested.   |
 |    24.3 | Supported, *until 2020*.              |
-|  < 24.2 | **No longer supported**               |
+|  ≦ 24.2 | **No longer supported**               |
+
+* [**v1.19.1** Last version supporting Emacs 24.2 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.19.1)
 
 ## for UNIX/Linux users
 
