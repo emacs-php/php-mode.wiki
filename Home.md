@@ -35,5 +35,5 @@ Here are Emacs modes that are either alternatives to this fork of php-mode, or w
 * [Extensions to php mode by David Arroyo](https://savannah.nongnu.org/projects/php-ext-el/)
 
 [php]: http://php.net/
-[emacs]: http://www.gnu.org/software/emacs/
-[issues]: https://github.com/ejmr/php-mode/issues
+[emacs]: https://www.gnu.org/software/emacs/
+[issues]: https://github.com/emacs-php/php-mode/issues
