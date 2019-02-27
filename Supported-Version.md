@@ -8,6 +8,8 @@ Please note that when used in combination with [Flymake](https://www.emacswiki.o
 
 We recommend using the latest stable version of [GNU Emacs](https://www.gnu.org/software/emacs/).
 
+We are testing not only GNU Emacs but also the latest snapshot of [remacs](https://github.com/remacs/remacs).
+
 ## versions
 
 | Version | Support                               |
