@@ -7,7 +7,7 @@ Since PHP Mode is not bundled with both Emacs built-in and [official ELPA](https
 
 ## Using `list-packages` menu
 
- 1. Run <kbd>M-x list-package</kbd> and choose `php-mode` package.
+ 1. Run <kbd>M-x list-packages</kbd> and choose `php-mode` package.
  2. Press <kbd>RET</kbd> and `Install` button, or <kbd>I</kbd> and <kbd>x</kbd> key in package list.
 
 > ![](https://github.com/emacs-php/emacs-php.github.io/blob/master/gif/php-list-package.gif)
