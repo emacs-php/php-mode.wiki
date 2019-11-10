@@ -17,7 +17,8 @@ We are testing not only GNU Emacs but also the latest snapshot of [remacs](https
 | Version | Support                               |
 |---------|---------------------------------------|
 | 27(dev) | **Supported**                         |
-|    26.2 | **Recommended**                       |
+|    26.3 | **Recommended**                       |
+|    26.2 | **Supported**                         |
 |    26.1 | **Supported**                         |
 |    25.3 | **Supported**                         |
 |    25.2 | **Supported**                         |
@@ -27,6 +28,7 @@ We are testing not only GNU Emacs but also the latest snapshot of [remacs](https
 |    24.3 | Supported, *until 2020*.              |
 |  ≦ 24.2 | **No longer supported**               |
 
+* [**v1.22.x** Last version supporting Emacs 25.1 and earlier]
 * [**v1.19.1** Last version supporting Emacs 24.2 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.19.1)
 
 ## for UNIX/Linux users
