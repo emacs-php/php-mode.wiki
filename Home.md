@@ -29,7 +29,7 @@ Here are Emacs modes that are either alternatives to this fork of php-mode, or w
 * [php-mode at Sourceforge](http://php-mode.sourceforge.net/)
 * [Mewde php-mode](http://mewde.blogspot.com/2008/10/new-update-for-emacs-php-mode.html)
 * [php-mode for XEmacs](http://deboutv.free.fr/lisp/php/index.php)
-* [php-mode by Fred Yankowski](http://www.ontosys.com/src/php-mode.el)
+* [php-mode by Fred Yankowski](https://github.com/emacs-php/historical/tree/master/ontosys)
 * [pi-php-mode by Philippe Ivaldi](https://github.com/pivaldi/pi-php-mode)
 * [phpplus-mode by Brian Zwahr](https://github.com/echosa/phpplus-mode)
 * [Extensions to php mode by David Arroyo](https://savannah.nongnu.org/projects/php-ext-el/)
