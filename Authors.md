@@ -8,11 +8,7 @@ This fork builds on the work of:
 
 The current maintainer is:
 
- * USAMI Kenta (@zonuexe)
-
-## R.I.P.
-
-**Eric James Michael Ritz** ([@ejmr](https://github.com/ejmr), [u/RenJMR](https://old.reddit.com/user/RenJMR)) worked hard as maintainer of PHP Mode from 2011 to 2017.  He wrote [Request: The Future of PHP Mode (TL;DR Near Bottom)](https://old.reddit.com/r/emacs/comments/6pchsm/request_the_future_of_php_mode_tldr_near_bottom/) and inherited PHP Mode to us. [He passed away in September 2018.](https://www.floydmortuary.com/obituaries/Eric-Ritz/#!/TributeWall)  *Eric, we are indebted to you.*
+ * [USAMI Kenta (@zonuexe)](https://github.com/zonuexe)
 
 ## Contributors
 
