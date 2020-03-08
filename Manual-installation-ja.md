@@ -1,6 +1,6 @@
 # 手動でのインストール
 
-このプロジェクトを `git cline` または、[php-mode releases]からzip/tarアーカイブをダウンロードして展開してください。
+このプロジェクトを `git clone` または、[php-mode releases]からzip/tarアーカイブをダウンロードして展開してください。
 
 ## A: `(load php-mode-autoloads.el)` *(推奨)*
 
