@@ -16,19 +16,15 @@ We are testing not only GNU Emacs but also the latest snapshot of [remacs](https
 
 | Version | Support                               |
 |---------|---------------------------------------|
-| 27(dev) | **Supported**                         |
+| 27(dev/RC) | *In development*                   |
 |    26.3 | **Recommended**                       |
 |    26.2 | **Supported**                         |
 |    26.1 | **Supported**                         |
 |    25.3 | **Supported**                         |
 |    25.2 | **Supported**                         |
-|    25.1 | *Compatible*, but it is not tested.   |
-|    24.5 | Supported, *until 2020*.              |
-|    24.4 | *Compatible*, but it is not tested.   |
-|    24.3 | Supported, *until 2020*.              |
-|  ≦ 24.2 | **No longer supported**               |
+|  ≦ 24.1 | **No longer supported**               |
 
-* [**v1.22.x** Last version supporting Emacs 25.1 and earlier]
+* [**v1.23.0** Last version supporting Emacs 25.1 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.23.0)
 * [**v1.19.1** Last version supporting Emacs 24.2 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.19.1)
 
 ## for UNIX/Linux users
