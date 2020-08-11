@@ -16,7 +16,7 @@ We are testing not only GNU Emacs but also the latest snapshot of [remacs](https
 
 | Version | Support                               |
 |---------|---------------------------------------|
-| 27(dev/RC) | *In development*                   |
+|    27.1 | **Recommended**                       |
 |    26.3 | **Recommended**                       |
 |    26.2 | **Supported**                         |
 |    26.1 | **Supported**                         |
