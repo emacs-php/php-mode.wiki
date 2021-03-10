@@ -4,7 +4,7 @@ PHP Mode supports PHP 5, 7.x, 8.0 and a new syntax of PHP.  We will be able to e
 
 Please note that when used in combination with [Flymake](https://www.emacswiki.org/emacs/FlyMake) or [Flycheck](http://www.flycheck.org/en/latest/), if the PHP versions of the development environment and the production environment are different, the syntax introduced in the new version will not be detected as an error.  For example, when your application code works with PHP 5.6, there is a return type declaration.
 
-If you can select a version, look at [PHP Supported Versions](https://www.php.net/supported-versions.php) and select the latest version possible.  All PHP 5.x versions and PHP 7.0 are already obsolete.  **The latest PHP is the best PHP.**
+If you can select a version, look at [PHP Supported Versions](https://www.php.net/supported-versions.php) and select the latest version possible.  All PHP 5.x versions and PHP 7.2 are already obsolete.  **The latest PHP is the best PHP.**
 
 # 📝 Emacs
 
@@ -22,7 +22,7 @@ We are testing not only GNU Emacs but also the latest snapshot of [remacs](https
 |    26.1 | **Supported**                         |
 |    25.3 | **Supported**                         |
 |    25.2 | **Supported**                         |
-|  ≦ 24.1 | **No longer supported**               |
+|  ≦ 25.1 | **No longer supported**               |
 
 * [**v1.23.0** Last version supporting Emacs 25.1 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.23.0)
 * [**v1.19.1** Last version supporting Emacs 24.2 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.19.1)
