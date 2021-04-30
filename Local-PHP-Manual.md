@@ -20,3 +20,4 @@ Put follows code into your .emacs (`~/.emacs.d/init.el`) file:
 
  * You don't need to use the local manual unless you are offline.
  * `php-search-documentation-function` was added in **PHP Mode 2.0**.
+   * Merged PR: [Divide functions for the PHP manual to php.el and php-local-manual.el by zonuexe · Pull Request #663 · emacs-php/php-mode](https://github.com/emacs-php/php-mode/pull/663)
