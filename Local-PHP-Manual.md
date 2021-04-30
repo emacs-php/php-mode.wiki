@@ -1,5 +1,7 @@
 > Notice: This feature is not actively maintained. See [Unmaintained Features](https://github.com/emacs-php/php-mode/wiki/Unmaintained-Features).
 
+# `php-search-documentation` using local manual
+
 ## Setup
 
 Download “Many HTML files” for your favorite language from [Download documentation](https://www.php.net/download-docs.php) and expand the file.
