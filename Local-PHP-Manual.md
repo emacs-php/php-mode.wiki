@@ -2,6 +2,8 @@
 
 ## `php-search-documentation` using local manual
 
+When this feature is enabled, `php-search-documentation` (which is bound to `C-c C-f` by default) will open a locally installed manual in your browser instead of the online manual at [www.php.net](https://www.php.net/manual/).
+
 ### Setup
 
 Download “Many HTML files” for your favorite language from [Download documentation](https://www.php.net/download-docs.php) and expand the file.
