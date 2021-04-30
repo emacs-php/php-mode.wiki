@@ -11,3 +11,8 @@ Put follows code into your .emacs (`~/.emacs.d/init.el`) file:
  '(php-manual-path (expand-file-name "~/local/share/php-manual"))
  '(php-search-documentation-function #'php-local-manual-search))
 ```
+
+### Hint
+
+ * You don't need to use the local manual unless you are offline.
+ * `php-search-documentation-function` was added in **PHP Mode 2.0**.
