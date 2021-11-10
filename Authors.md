@@ -43,7 +43,7 @@ In chronological order:
 23. Gerrit Riessen
 24. Eric Mc Sween
 25. Ville Skytta
-26. Giacomo Tesio
+26. [Giacomo Tesio](http://www.tesio.it/)
 27. Urban Müller
 28. [Engelke Eschner](https://github.com/tekai)
 29. Lennart Borgman
