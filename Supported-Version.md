@@ -1,10 +1,10 @@
 # 🐘 PHP
 
-PHP Mode supports PHP 5, 7.x, 8.0 and a new syntax of PHP.  We will be able to edit PHP 5 until future grammar incompatibility is introduced in PHP version.
+PHP Mode supports PHP 5.x to 8.x and a new syntax of PHP.  We will be able to edit PHP 5 until future grammar incompatibility is introduced in PHP version.
 
 Please note that when used in combination with [Flymake](https://www.emacswiki.org/emacs/FlyMake) or [Flycheck](http://www.flycheck.org/en/latest/), if the PHP versions of the development environment and the production environment are different, the syntax introduced in the new version will not be detected as an error.  For example, when your application code works with PHP 5.6, there is a return type declaration.
 
-If you can select a version, look at [PHP Supported Versions](https://www.php.net/supported-versions.php) and select the latest version possible.  All PHP 5.x versions and PHP 7.2 are already obsolete.  **The latest PHP is the best PHP.**
+If you can select a version, look at [PHP Supported Versions](https://www.php.net/supported-versions.php) and select the latest version possible.  All PHP 5.x versions and PHP 7.3 are already obsolete.  **The latest PHP is the best PHP.**
 
 # 📝 Emacs
 
