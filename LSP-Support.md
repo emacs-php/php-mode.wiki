@@ -1,5 +1,7 @@
 [**LSP**](https://langserver.org/) is a protocol for providing language-specific development support functions by intercommunicating with another process.
 
+There are multiple Language Servers for PHP and LSP Clients for Emacs, so you have to make a choice.
+
 # Language Servers
 
 There are several Language Servers for PHP. In order for you to add IDE-like functionality to PHP Mode, you must install any Language Server.
@@ -10,7 +12,10 @@ There are several Language Servers for PHP. In order for you to add IDE-like fun
 
 ## Intelephense
 
-[Intelephense](https://intelephense.com/) is released as an extension of VS Code, but is available as a Language Server. It's peculiar that this server runs on the Node.js runtime instead of PHP.  This is available without payment, but please be aware that it is not free (libre) software.  [The EULA restricts](https://intelephense.com/eula.html) you from modifying or reverse engineering this software.
+[Intelephense](https://intelephense.com/) is released as an extension of Visual Studio Code, but is available as a Language Server. It's peculiar that this server runs on the Node.js runtime instead of PHP.
+
+> This is available without payment, but please be aware that it is not free (libre) software.
+> [The EULA restricts](https://intelephense.com/eula.html) you from modifying or reverse engineering this software.
 
 # LSP Clients
 
