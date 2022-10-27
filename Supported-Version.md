@@ -18,7 +18,7 @@ We are testing not only GNU Emacs but also the latest snapshot of [remacs](https
 |---------|---------------------------------------|
 |    28.2 | **Recommended**                       |
 |    28.1 | **Supported**                         |
-|    27.x | **Not Recommended** highlighting flickers |
+|    27.x | **Not Recommended.** highlighting flickers |
 |    26.3 | **Supported**                         |
 |    26.2 | **Supported**                         |
 |    26.1 | **Supported**                         |
