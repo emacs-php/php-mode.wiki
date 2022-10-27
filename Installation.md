@@ -1,25 +1,26 @@
 # 💾 Installation
 
-Since PHP Mode is not bundled with both Emacs built-in and [official ELPA](https://elpa.gnu.org/), you need to add [MELPA](https://melpa.org/) or [MELPA Stable](https://stable.melpa.org/) to your [.emacs Init file](https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html) (`~/.emacs.d/init.el`).
+PHP Mode is available from [NonGNU ELPA](https://elpa.nongnu.org/nongnu/php-mode.html).
+If you are using Emacs28, just run the following command.
+
+```
+M-x package-install RET php-mode RET
+```
+
+`RET` means press the key marked <kbd>↵ Enter</kbd> or <kbd>return</kbd> on your keyboard.
+
+## Get latest development version
+
+Versions published in NonGNU ELPA are marked stable, but are rarely released. Don't hesitate to use the latest PHP Mode to get the best support.
+
+If you want to get the latest development version of PHP Mode, please add the [MELPA](https://melpa.org/) repository.
 
  * [Getting Started - MELPA](https://melpa.org/#/getting-started)
- * [Getting Started - MELPA Stable](https://stable.melpa.org/#/getting-started)
 
-## Using `list-packages` menu
+MELPA is also useful for finding useful packages for development outside of PHP Mode.
 
- 1. Run <kbd>M-x list-packages</kbd> and choose `php-mode` package.
- 2. Press <kbd>RET</kbd> and `Install` button, or <kbd>I</kbd> and <kbd>x</kbd> key in package list.
+## Debian's package
 
-> ![](https://github.com/emacs-php/emacs-php.github.io/blob/master/gif/php-list-package.gif)
+If you don't want to use Emacs' packaging system, you can also install PHP Mode system-wide with [`apt-get install elpa-php-mode`](https://packages.debian.org/sid/elpa-php-mode).
 
-## Using `packages-install` command
-
-> ![](https://github.com/emacs-php/emacs-php.github.io/blob/master/gif/php-package-install.gif)
-
-## Using `use-package`
-
-If you are already using [use-package](https://github.com/jwiegley/use-package), PHP Mode will be automatically installed simply by adding the `:ensure t` keyword.
-
-```el
-(use-package php-mode :ensure t)
-```
+You can get it with apt-get on Ubuntu as well as Debian. Note that the version provided by Ubuntu always lags behind Debian. It's probably incompatible with newer versions of Emacs and PHP, and can cause errors while editing.
