@@ -16,9 +16,10 @@ We are testing not only GNU Emacs but also the latest snapshot of [remacs](https
 
 | Version | Support                               |
 |---------|---------------------------------------|
-|    28.1 | **Recommended**                       |
+|    28.2 | **Recommended**                       |
+|    28.1 | **Supported**                         |
 |    27.x | **Not Recommended** highlighting flickers |
-|    26.3 | **Recommended**                       |
+|    26.3 | **Supported**                         |
 |    26.2 | **Supported**                         |
 |    26.1 | **Supported**                         |
 |    25.3 | **Supported**                         |
