@@ -33,4 +33,4 @@ There are two known LSP Clients in Emacs. They have different characteristics. L
 
 ## lsp-bridge
 
-[lsp-bridge](https://github.com/manateelazycat/lsp-bridge) is the fastest LSP client in Emacs. Smooth completion is achieved by bridging Python with the language server. This makes it incompatible with Emacs' built-in features.
+[lsp-bridge](https://github.com/manateelazycat/lsp-bridge) is the fastest LSP client in Emacs. Smooth completion is achieved by bridging Python with the language server. This makes it incompatible with Emacs' built-in features. It is not yet registered with any ELPA and requires a special installation method.
