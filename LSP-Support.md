@@ -30,3 +30,7 @@ There are two known LSP Clients in Emacs. They have different characteristics. L
 ## LSP Mode
 
 [LSP Mode](https://github.com/emacs-lsp/lsp-mode) is a feature-rich LSP Client. It also has bundled integration with Language Servers like Intelephense by default. [LSP-UI](https://emacs-lsp.github.io/lsp-ui/) provides a rich IDE-like interface for GUI Emacs.
+
+## lsp-bridge
+
+[lsp-bridge](https://github.com/manateelazycat/lsp-bridge) is the fastest LSP client in Emacs. Smooth completion is achieved by bridging Python with the language server. This makes it incompatible with Emacs' built-in features.
