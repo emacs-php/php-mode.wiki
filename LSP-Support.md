@@ -34,3 +34,7 @@ There are two known LSP Clients in Emacs. They have different characteristics. L
 ## lsp-bridge
 
 [lsp-bridge](https://github.com/manateelazycat/lsp-bridge) is the fastest LSP client in Emacs. Smooth completion is achieved by bridging Python with the language server. This makes it incompatible with Emacs' built-in features. It is not yet registered with any ELPA and requires a special installation method.
+
+# Which one should I choose?
+
+As I write this article, I advocate the combination of **Phpactor** and **lsp-bridge**. I have been backing Phpactor for a long time and it is still in active development. lsp-bridge is a recently announced latecomer LSP client implementation that achieves surprisingly fast completion. I also like the powerful AI input assistance provided by [Tabnine](https://www.tabnine.com/).
