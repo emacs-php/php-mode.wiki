@@ -19,7 +19,15 @@ If you want to get the latest development version of PHP Mode, please add the [M
 
 MELPA is also useful for finding useful packages for development outside of PHP Mode.
 
+## Manual installation
+
+If you don't want to depend on a package manager, you can install the Lisp files directly in the traditional way.  See [[Manual-installation]] for our recommended install method.
+
 ## Debian's package
+
+
+> **Notice**
+> This method is suitable for temporary installations where you and your colleagues are not Emacs or PHP power users.
 
 If you don't want to use Emacs' packaging system, you can also install PHP Mode system-wide with [`apt-get install elpa-php-mode`](https://packages.debian.org/sid/elpa-php-mode).
 
