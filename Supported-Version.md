@@ -14,6 +14,7 @@ It is recommended to use the latest stable version of [GNU Emacs](https://www.gn
 
 | Version | Support                               |
 |---------|---------------------------------------|
+|    29.1 | **Recommended**                       |
 |    28.2 | **Recommended**                       |
 |    28.1 | **Supported**                         |
 |    27.x | **Not Recommended.** highlighting flickers |
