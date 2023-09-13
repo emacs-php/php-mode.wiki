@@ -1,6 +1,14 @@
 Please `git clone` this project or download and unarchive tar or zip file from [php-mode releases].
 
-You can choose one of the following **A**, **B**, **C** installation methods.
+## Requirements
+
+ * `make` - POSIX make command
+ * `emacs` - GNU Emacs
+ * `eask` - [Emacs Eask](https://emacs-eask.github.io/)
+   * Please see [💾 Install Eask](https://emacs-eask.github.io/Getting-Started/Install-Eask/)
+
+> **Note**
+> You can choose one of the following **A**, **B**, **C** installation methods.
 
 ## **A**: `(load php-mode-autoloads.el)` *(RECOMMENDED)*
 
