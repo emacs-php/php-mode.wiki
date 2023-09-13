@@ -2,6 +2,13 @@
 
 このプロジェクトを `git clone` または、[php-mode releases]からzip/tarアーカイブをダウンロードして展開してください。
 
+## 要件
+
+ * `make` - POSIX make command
+ * `emacs` - GNU Emacs
+ * `eask` - [Emacs Eask](https://emacs-eask.github.io/)
+   * [💾 Install Eask](https://emacs-eask.github.io/Getting-Started/Install-Eask/)をご参照ください
+
 ## A: `(load php-mode-autoloads.el)` *(推奨)*
 
 これはパッケージマネージャを利用した場合と同等のパフォーマンスと使いやすさを両立した初期化方法です。
