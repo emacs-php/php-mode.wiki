@@ -7,7 +7,7 @@ Please `git clone` this project or download and unarchive tar or zip file from [
  * `eask` - [Emacs Eask](https://emacs-eask.github.io/)
    * Please see [💾 Install Eask](https://emacs-eask.github.io/Getting-Started/Install-Eask/)
 
-> **Note**
+> [!NOTE]
 > You can choose one of the following **A**, **B**, **C** installation methods.
 
 ## **A**: `(load php-mode-autoloads.el)` *(RECOMMENDED)*
