@@ -9,6 +9,9 @@
  * `eask` - [Emacs Eask](https://emacs-eask.github.io/)
    * [💾 Install Eask](https://emacs-eask.github.io/Getting-Started/Install-Eask/)をご参照ください
 
+> [!NOTE]
+> インストール方法は以下の**A**・**B**・**C**から選択してください。
+
 ## A: `(load php-mode-autoloads.el)` *(推奨)*
 
 これはパッケージマネージャを利用した場合と同等のパフォーマンスと使いやすさを両立した初期化方法です。
