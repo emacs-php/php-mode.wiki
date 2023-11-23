@@ -1,11 +1,10 @@
 Changes for PHP Mode by Version
 ===============================
 
-**Note:** This document does not list every change from every version,
-because when I (Eric James Michael Ritz) took over the project I did
-not have a record of all changes available.
-
-Since 1.18.0, USAMI Kenta took over the maintainer.
+> [!NOTE]
+> * This document records the changelog during [Eric James Michael Ritz](https://github.com/ejmr)'s time as maintainer.
+> * Since 1.18.0, [Kenta Usami](https://github.com/zonuexe) has taken over as maintainer from Eric.
+> * Releases after 1.19.1 can be found in [CHANGELOG.md](https://github.com/emacs-php/php-mode/blob/master/CHANGELOG.md).
 
 ## 1.19.0 (2018-03-05)
 
