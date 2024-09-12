@@ -14,14 +14,11 @@ It is recommended to use the latest stable version of [GNU Emacs](https://www.gn
 
 | Version | Support                               |
 |---------|---------------------------------------|
-|    29.1 | **Recommended**                       |
-|    28.2 | **Recommended**                       |
-|    28.1 | **Supported**                         |
+| 30.0.60 | *Maybe available*                     |
+|    29.x | **Recommended**                       |
+|    28.x | **Supported**                         |
 |    27.x | **Not Recommended.** highlighting flickers |
-|    26.3 | **Supported**                         |
-|    26.2 | Compatible, but it is not tested.     |
-|    26.1 | **Supported**                         |
-|  ≦ 25.3 | **No longer supported**               |
+|  ≦ 26.3 | **No longer supported**               |
 
 * [**v1.24.3** Last version supporting Emacs 25.3 and earlier](https://github.com/emacs-php/php-mode/releases/tag/v1.24.3)
 * [**v1.23.0** Last version supporting Emacs 25.1 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.23.0)
