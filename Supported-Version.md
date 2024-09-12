@@ -20,6 +20,7 @@ It is recommended to use the latest stable version of [GNU Emacs](https://www.gn
 |    27.x | **Not Recommended.** highlighting flickers |
 |  ≦ 26.3 | **No longer supported**               |
 
+* [**v1.26.1** Last version supporting Emacs 26.3 and earlier](https://github.com/emacs-php/php-mode/releases/tag/v1.26.1)
 * [**v1.24.3** Last version supporting Emacs 25.3 and earlier](https://github.com/emacs-php/php-mode/releases/tag/v1.24.3)
 * [**v1.23.0** Last version supporting Emacs 25.1 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.23.0)
 * [**v1.19.1** Last version supporting Emacs 24.2 and earlier](https://github.com/ejmr/php-mode/releases/tag/v1.19.1)
